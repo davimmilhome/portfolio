@@ -334,6 +334,7 @@ h1{
 
 .projects-title{
   margin:0;
+  --textos-icon-size:.75em;
 }
 
 .textos-icon{
